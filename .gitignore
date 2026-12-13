@@ -1,0 +1,127 @@
+# =====================================================================
+# SafeMate monorepo
+# apps/      SMD (Spring Boot back office), SMB (bot), SMM (Flutter), SMW (Svelte)
+# services/  SML (FastAPI OCR / ML)
+# deploy/    docker compose (dev + QA), Postgres init scripts
+# =====================================================================
+
+# ---- Secrets (ALL apps): no .env files; settings live in ~/.safemate/ ----
+.env*
+!.env.example
+*.config
+!*.config.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials*.json
+service-account*.json
+**/android/key.properties
+
+# ---- Database dumps (contain users, sessions, audit rows) ----
+*.dump
+*.backup
+*.sql.gz
+
+# ---- Model weights and datasets (see docs/models.md) ----
+services/SML/models/**
+!services/SML/models/**/
+!services/SML/models/**/.gitkeep
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+datasets/
+data/raw/
+
+# ---- Private local output: real user screenshots / OCR text ----
+services/SML/results/
+apps/SMD/storage/**
+!apps/SMD/storage/**/
+!apps/SMD/storage/**/.gitkeep
+
+# ---- Java / Gradle / Maven (SMD) ----
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+target/
+out/
+.gradle/
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+*.jar
+*.war
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+HELP.md
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ---- Python (SML) ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+.ipynb_checkpoints/
+
+# ---- Node / web (SMW) ----
+node_modules/
+.svelte-kit/
+.vite/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Flutter / Dart (SMM) ----
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.fvm/
+**/generated_plugin_registrant.dart
+**/android/local.properties
+**/android/captures/
+**/android/**/GeneratedPluginRegistrant.java
+**/ios/Pods/
+**/ios/**/xcuserdata
+**/ios/**/DerivedData/
+**/ios/.symlinks/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+
+# ---- OS / editors / local tools ----
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+
+# Local task notes (not shared)
+/task.md
