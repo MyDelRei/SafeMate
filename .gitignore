@@ -122,3 +122,6 @@ Thumbs.db
 *.ipr
 .vscode/
 *.swp
+
+# Local task notes (not shared)
+/task.md
