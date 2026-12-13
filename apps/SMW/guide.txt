@@ -1,0 +1,3 @@
+Hello guys!! 
+
+SMW mean SafeMate Web application This is our frontend web using svelte 

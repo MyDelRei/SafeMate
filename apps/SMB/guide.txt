@@ -1,0 +1,6 @@
+Hello guys!! 
+
+SMB mean : SafeMate Bot this is the project where we build service integrate with Telegram API
+
+- this is 3rd priority ( can be used with spring boot )
+

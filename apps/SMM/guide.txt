@@ -1,0 +1,4 @@
+Hello guys!! 
+
+SML mean : SafeMate Mobile App this is the project where we use flutter to build our app
+

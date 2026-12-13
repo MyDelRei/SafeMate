@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{common/layout :: page('Scam Model', 'scam', ~{::content})}">
+<body>
+<div th:fragment="content">
+    <header th:replace="~{common/ui :: pageHeader('ML · Scam Model', 'Scam Model', 'Test the scam detection model.')}"></header>
+    <section th:replace="~{common/ui :: emptyState('Coming soon', 'The scam model page is not built yet.')}"></section>
+</div>
+</body>
+</html>
